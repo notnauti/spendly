@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import sys; print\\(sys.version\\)\")",
+      "Bash(pip show *)",
+      "Bash(python3 -m venv venv)",
+      "Bash(python -m venv venv)",
+      "Bash(./venv/Scripts/python -m mypy .)"
+    ]
+  }
+}
